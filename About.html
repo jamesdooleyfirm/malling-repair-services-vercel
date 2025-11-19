@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Malling Repair Services - MOT & Tyres Centre Maidstone | Car Servicing & Repairs</title>
+    <link rel="icon" type="favicon" href="https://drive.google.com/thumbnail?id=14JMiG1tI_QaU8sFrixI_q4P6tF7h005q&sz=w500">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" />
+    <meta name="description" content="Learn about Malling Repair Services - MOT & Tyres Centre Maidstone — trusted experts with 40+ years experience in MOT testing, car servicing, and repairs">
+
+    <style>
+        /* ======================
+     BASE STYLES
+  ====================== */
+        html,
+        body {
+            background-color: #FFFFFF;
+            transition: all 0.3s;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            text-align: justify;
+            overflow-x: hidden;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        /* ======================
+     HEADER STYLES
+  ====================== */
+        header {
+            background-color: #053ca9;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+
+        .logo img {
+            max-height: 40px;
+            margin-right: 10px;
+            width: auto;
+        }
+
+        .website-name {
+            font-size: 20px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #FFD700;
+        }
+
+        .mobile-menu-icon {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 100%;
+            background-color: #0c2e4f;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #0052A3;
+        }
+
+        /* ======================
+     HERO SECTION
+  ====================== */
+        .hero {
+            margin-top: 70px;
+            position: relative;
+            background-image: url('https://drive.google.com/thumbnail?id=11B5aYL629sBeS8uMIt4f8kK5NXQwILUg&sz=w1000');
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            height: 60vh;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 1;
+        }
+
+        .hero h1,
+        .hero button {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 6vw, 56px);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            background-color: #FFD700;
+            color: #000;
+            border: none;
+            padding: 12px 30px;
+            font-size: 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #ffcc00;
+        }
+
+        /* ======================
+     CONTAINER & SECTIONS
+  ====================== */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #0066CC;
+            font-size: 26px;
+        }
+
+        .section h3 {
+            color: #053ca9;
+            font-size: 22px;
+            margin-top: 0;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        /* Google Maps Styles */
+        .google-maps-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .google-maps {
+            flex: 1;
+            min-width: 280px;
+            height: 300px;
+        }
+
+        .google-maps iframe {
+            width: 100%;
+            height: 100%;
+        }
+
+        .line {
+            width: 100%;
+            height: 1px;
+            background-color: #ccc;
+            margin: 30px 0;
+        }
+
+        .youtube-link {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .youtube-link iframe {
+            width: 100%;
+            max-width: 800px;
+            aspect-ratio: 16/9;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Google embeds */
+        .google-form iframe,
+        .google-slides iframe,
+        .google-calendar iframe,
+        .google-docs iframe,
+        .google-drawing iframe {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .google-slides iframe {
+            height: 400px;
+        }
+
+        .google-calendar iframe {
+            height: 400px;
+        }
+
+        .google-docs iframe {
+            height: 500px;
+        }
+
+        .google-drawing iframe {
+            height: 400px;
+        }
+
+        /* ======================
+     SERVICES SECTION
+  ====================== */
+        .content-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 0;
+        }
+
+        .content {
+            flex: 1 1 60%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            min-width: 280px;
+        }
+
+        .content p {
+            margin-top: 0;
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .content-wrapper p {
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .image-container {
+            flex: 1 1 35%;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            min-width: 280px;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .online-links {
+            padding: 0 20px;
+        }
+
+        .online-links ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .online-links li {
+            margin-bottom: 10px;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .online-links a {
+            color: #0066CC;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .online-links a:hover {
+            color: #053ca9;
+            text-decoration: underline;
+        }
+
+        /* Reviews Section */
+        .reviews-container {
+            width: 100%;
+            max-width: 100%;
+            margin: 20px auto;
+            padding: 0 10px;
+        }
+
+        .reviews-container>div {
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        /* ======================
+     FOOTER
+  ====================== */
+        footer {
+            background-color: #053ca9;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            word-wrap: break-word;
+            margin: 10px 0;
+        }
+
+        .socialIcons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .socialIcons a {
+            text-decoration: none;
+            padding: 10px;
+            background-color: white;
+            border-radius: 50%;
+            transition: 0.3s;
+        }
+
+        .socialIcons a i {
+            font-size: 1.5em;
+            color: black;
+        }
+
+        .socialIcons a:hover {
+            background-color: #555;
+        }
+
+        /* ======================
+     RESPONSIVE DESIGN
+  ====================== */
+        @media screen and (max-width: 768px) {
+            header {
+                padding: 12px 15px;
+            }
+
+            .logo img {
+                max-height: 35px;
+            }
+
+            .website-name {
+                font-size: 14px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-icon {
+                display: block;
+            }
+
+            .dropdown-content.show {
+                display: block;
+            }
+
+            .hero {
+                height: 50vh;
+                min-height: 350px;
+                margin-top: 60px;
+            }
+
+            .hero h1 {
+                font-size: clamp(24px, 8vw, 36px);
+            }
+
+            .hero button {
+                padding: 10px 25px;
+                font-size: 16px;
+            }
+
+            .container {
+                padding: 30px 15px;
+            }
+
+            .section {
+                margin-bottom: 30px;
+            }
+
+            .section h2 {
+                font-size: 22px;
+            }
+
+            .section h3 {
+                font-size: 20px;
+            }
+
+            .content-wrapper {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .content,
+            .image-container {
+                flex: 1 1 100%;
+                width: 100%;
+            }
+
+            .image-container {
+                justify-content: center;
+            }
+
+            .image-container img {
+                max-width: 100%;
+                height: auto;
+                min-height: 200px;
+            }
+
+            .google-maps-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .google-maps {
+                width: 100%;
+                height: 250px;
+            }
+
+            .google-slides iframe,
+            .google-calendar iframe {
+                height: 300px;
+            }
+
+            .online-links {
+                padding: 0 15px;
+                text-align: left;
+            }
+
+            .online-links p {
+                margin-left: 0 !important;
+            }
+
+            .reviews-container {
+                padding: 0 5px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+
+            header {
+                padding: 10px 12px;
+            }
+
+            .logo img {
+                max-height: 30px;
+                margin-right: 8px;
+            }
+
+            .website-name {
+                font-size: 12px;
+            }
+
+            .hero {
+                height: 40vh;
+                min-height: 300px;
+                margin-top: 55px;
+            }
+
+            .hero h1 {
+                font-size: 24px;
+                margin-bottom: 15px;
+            }
+
+            .hero button {
+                padding: 8px 20px;
+                font-size: 14px;
+            }
+
+            .container {
+                padding: 20px 12px;
+            }
+
+            .section h2 {
+                font-size: 20px;
+            }
+
+            .section h3 {
+                font-size: 18px;
+            }
+
+            .content p,
+            .content-wrapper p {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .image-container img {
+                height: auto;
+                min-height: 180px;
+            }
+
+            .google-maps {
+                height: 220px;
+            }
+
+            .youtube-link iframe {
+                max-width: 100%;
+            }
+
+            .google-slides iframe,
+            .google-calendar iframe,
+            .google-docs iframe {
+                height: 250px;
+            }
+
+            .socialIcons {
+                gap: 10px;
+            }
+
+            .socialIcons a {
+                padding: 8px;
+            }
+
+            .socialIcons a i {
+                font-size: 1.3em;
+            }
+
+            footer p {
+                font-size: 12px;
+                padding: 0 10px;
+            }
+        }
+
+        @media screen and (max-width: 360px) {
+            .website-name {
+                font-size: 11px;
+            }
+
+            .logo img {
+                max-height: 28px;
+            }
+
+            .hero h1 {
+                font-size: 20px;
+            }
+
+            .section h2 {
+                font-size: 18px;
+            }
+
+            .section h3 {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="logo-container">
+            <div class="logo">
+                <img src="https://drive.google.com/thumbnail?id=14JMiG1tI_QaU8sFrixI_q4P6tF7h005q&sz=w500"
+                    alt="Malling Repair Services - MOT & Tyres Centre Maidstone">
+            </div>
+            <div class="website-name">Malling Repair Services - MOT & Tyres Centre Maidstone</div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#home">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="dropdown-content">
+                <a href="index.html">Home</a>
+                <a href="#home">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>About Malling Repair Services</h1>
+        <a href="tel:01622663960"><button>Call Now</button></a>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <br>
+            <p>At <a href="index.html" style="text-decoration: none; color: #7096c5;">Malling Repair Services - MOT & Tyres Centre Maidstone</a>,
+                we're proud to be your trusted local garage with over 40 years of experience serving the Maidstone community. Since our establishment in 1983, we've built a reputation for reliability, professionalism, and personal service that keeps our customers coming back year after year.</p>
+                
+            <p>Our journey began with a simple mission: to provide honest, high-quality garage services that vehicle owners can rely on. Over the decades, we've grown and adapted to changes in automotive technology while maintaining our commitment to the personal touch that sets us apart. Our team of certified technicians combines traditional expertise with modern diagnostic equipment to deliver comprehensive vehicle care.</p>
+            
+            <p>As a DVSA-approved MOT test centre, we take pride in our thorough inspections and our ability to perform necessary repairs on-site, saving our customers time and hassle. From MOT testing and all levels of car servicing to clutch replacements, timing belts, DPF cleaning, air conditioning re-gas, tyres, and all types of mechanical repairs, we offer complete solutions tailored to meet your needs and budget.</p>
+            
+            <p>Located conveniently at 34-38 Foster Street, we proudly serve the Maidstone community with a full range of vehicle maintenance and repair services. At Malling Repair Services, trust and personal service come first. That's why so many of our customers have stayed with us over the decades. When you choose us, you're not just another job - you're part of our community.</p>
+            
+            <p>Our commitment to honest pricing, fast turnaround times, and exceptional workmanship has made us the trusted choice for vehicle owners throughout Maidstone and the surrounding areas. We treat every vehicle as if it were our own, with care, craftsmanship, and attention to detail that shows in every job we complete.</p>
+            <div class="line"></div>
+        </div>
+
+        <div class="container">
+            <h2 style=" color: #0066CC; font-size: 30px;">Find Us Online</h2>
+            <ul class="online-links">
+                <li><a href="https://www.facebook.com/Mallingrepairservices/">https://www.facebook.com/Mallingrepairservices/</a></li>
+                <li><a href="https://www.instagram.com/mallingrepairservice/">https://www.instagram.com/mallingrepairservice/</a></li>
+                <li><a href="https://uk.linkedin.com/company/malling-repair-services-limited">https://uk.linkedin.com/company/malling-repair-services-limited</a></li>
+                <li><a href="https://www.service4service.co.uk/garage/malling-repair-services-ltd-me15-6nh?">https://www.service4service.co.uk/garage/malling-repair-services-ltd-me15-6nh?</a></li>
+                <li><a href="https://www.fixter.co.uk/garage/malling-repair-services-ltd">https://www.fixter.co.uk/garage/malling-repair-services-ltd</a></li>
+                <li><a href="https://www.goodgaragescheme.com/pages/garage.aspx/3789/Malling+Repair+Services">https://www.goodgaragescheme.com/pages/garage.aspx/3789/Malling+Repair+Services</a></li>
+                <li><a href="https://trustmygarage.co.uk/garage/malling-repair-services-ltd/4097">https://trustmygarage.co.uk/garage/malling-repair-services-ltd/4097</a></li>
+                <li><a href="https://www.whocanfixmycar.com/garage/malling-repair-services">https://www.whocanfixmycar.com/garage/malling-repair-services</a></li>
+                <li><a href="https://wanderlog.com/place/details/12212452/malling-repair-services-ltd">https://wanderlog.com/place/details/12212452/malling-repair-services-ltd</a></li>
+                <li><a href="https://www.thefosseway.co.uk/listing/265149/">https://www.thefosseway.co.uk/listing/265149/</a></li>
+                <li><a href="https://malling-repair-services-ltd.wheree.com/">https://malling-repair-services-ltd.wheree.com/</a></li>
+                <li><a href="https://vehiclepay.uk/mot-centres/company/malling-repair-services-limited-maidstone">https://vehiclepay.uk/mot-centres/company/malling-repair-services-limited-maidstone</a></li>
+                <li><a href="https://good-garage-guide.honestjohn.co.uk/garages/m/malling-repair-services-maidstone/">https://good-garage-guide.honestjohn.co.uk/garages/m/malling-repair-services-maidstone/</a></li>
+                <li><a href="https://www.yell.com/biz/malling-repair-services-maidstone-754311/">https://www.yell.com/biz/malling-repair-services-maidstone-754311/</a></li>
+                <li><a href="https://bookmygarage.com/garage-detail/malling_repair_service/me15_6nh/">https://bookmygarage.com/garage-detail/malling_repair_service/me15_6nh/</a></li>
+                <li><a href="https://local.standard.co.uk/company/654176367169536">https://local.standard.co.uk/company/654176367169536</a></li>
+                <li><a href="https://www.autoinsider.co.uk/local/81267/malling-repair-services-ltd">https://www.autoinsider.co.uk/local/81267/malling-repair-services-ltd</a></li>
+                <li><a href="https://www.wegetyoufound.co.uk/listings/malling-repair-services-ltd/maidstone/auto-repair-shop">https://www.wegetyoufound.co.uk/listings/malling-repair-services-ltd/maidstone/auto-repair-shop</a></li>
+                <li><a href="https://www.feedsfloor.com/profile/mallingrepairservice">https://www.feedsfloor.com/profile/mallingrepairservice</a></li>
+                <li><a href="https://www.garagesandrecovery.co.uk/business/malling-repair-services">https://www.garagesandrecovery.co.uk/business/malling-repair-services</a></li>
+            </ul>
+        </div>
+        <br>
+        <br>
+    </div>
+
+    <footer>
+        <div class="footerContainer">
+            <div class="socialIcons">
+                <a href="https://www.facebook.com/Mallingrepairservices"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/mallingrepairservice/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.google.com/viewer/place?mid=/g/1tph1095"><i class="fa-brands fa-google"></i></a>
+                <a href="https://uk.linkedin.com/company/malling-repair-services-limited"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <p>Copyright &copy;2025 | Malling Repair Services - MOT & Tyres Centre Maidstone | 34-38 Foster St, Maidstone ME15 6NH, United Kingdom | 01622 663960</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuIcon = document.querySelector('.mobile-menu-icon');
+            const dropdownContent = document.querySelector('.dropdown-content');
+
+            mobileMenuIcon.addEventListener('click', () => {
+                dropdownContent.classList.toggle('show');
+            });
+
+            // Close the dropdown when clicking outside
+            window.addEventListener('click', (e) => {
+                if (!e.target.matches('.mobile-menu-icon') && !e.target.matches('.fa-bars')) {
+                    dropdownContent.classList.remove('show');
+                }
+            });
+        });
+
+        window.addEventListener('scroll', function () {
+            var header = document.getElementById('header');
+            header.classList.toggle('scrolled', window.pageYOffset > 0);
+        });
+    </script>
+
+</body>
+
+</html>

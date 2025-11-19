@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Malling Repair Services - MOT & Tyres Centre Maidstone | Car Servicing & Repairs</title>
+
+    <link rel="icon" type="image/x-icon"
+        href="https://drive.google.com/thumbnail?id=14JMiG1tI_QaU8sFrixI_q4P6tF7h005q&sz=w500">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <meta name="description"
+        content="Contact Malling Repair Services - MOT & Tyres Centre in Maidstone for professional MOT testing, car servicing, tyre fitting, and vehicle repairs.">
+    <style>
+        /* ======================
+     BASE STYLES
+  ====================== */
+        html,
+        body {
+            background-color: #FFFFFF;
+            transition: all 0.3s;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            text-align: justify;
+            overflow-x: hidden;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        /* ======================
+     HEADER STYLES
+  ====================== */
+        header {
+            background-color: #053ca9;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+
+        .logo img {
+            max-height: 40px;
+            margin-right: 10px;
+            width: auto;
+        }
+
+        .website-name {
+            font-size: 20px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #FFD700;
+        }
+
+        .mobile-menu-icon {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 100%;
+            background-color: #0c2e4f;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #0052A3;
+        }
+
+        /* ======================
+     HERO SECTION
+  ====================== */
+        .hero {
+            margin-top: 70px;
+            position: relative;
+            background-image: url('https://drive.google.com/thumbnail?id=11B5aYL629sBeS8uMIt4f8kK5NXQwILUg&sz=w1000');
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            height: 60vh;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 1;
+        }
+
+        .hero h1,
+        .hero button {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 6vw, 56px);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            background-color: #FFD700;
+            color: #000;
+            border: none;
+            padding: 12px 30px;
+            font-size: 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #ffcc00;
+        }
+
+        /* ======================
+     CONTAINER & SECTIONS
+  ====================== */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #0066CC;
+            font-size: 26px;
+        }
+
+        .section h3 {
+            color: #053ca9;
+            font-size: 22px;
+            margin-top: 0;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        /* Google Maps Styles */
+        .google-maps-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .google-maps {
+            flex: 1;
+            min-width: 280px;
+            height: 300px;
+        }
+
+        .google-maps iframe {
+            width: 100%;
+            height: 100%;
+        }
+
+        .line {
+            width: 100%;
+            height: 1px;
+            background-color: #ccc;
+            margin: 30px 0;
+        }
+
+        .youtube-link {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .youtube-link iframe {
+            width: 100%;
+            max-width: 800px;
+            aspect-ratio: 16/9;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Google embeds */
+        .google-form iframe,
+        .google-slides iframe,
+        .google-calendar iframe,
+        .google-docs iframe,
+        .google-drawing iframe {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .google-slides iframe {
+            height: 400px;
+        }
+
+        .google-calendar iframe {
+            height: 400px;
+        }
+
+        .google-docs iframe {
+            height: 500px;
+        }
+
+        .google-drawing iframe {
+            height: 400px;
+        }
+
+        /* Contact Form Styles */
+        .contact-form-container {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #053ca9;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+        }
+
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background-color: #0066CC;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background-color: #0052A3;
+        }
+
+        /* Contact Info Styles */
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .contact-item {
+            flex: 1;
+            min-width: 250px;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .contact-item i {
+            font-size: 24px;
+            color: #0066CC;
+            margin-bottom: 10px;
+        }
+
+        .contact-item h3 {
+            margin: 10px 0;
+            color: #053ca9;
+        }
+
+        /* ======================
+     SERVICES SECTION
+  ====================== */
+        .content-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 0;
+        }
+
+        .content {
+            flex: 1 1 60%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            min-width: 280px;
+        }
+
+        .content p {
+            margin-top: 0;
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .content-wrapper p {
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .image-container {
+            flex: 1 1 35%;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            min-width: 280px;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .online-links {
+            padding: 0 20px;
+        }
+
+        /* Reviews Section */
+        .reviews-container {
+            width: 100%;
+            max-width: 100%;
+            margin: 20px auto;
+            padding: 0 10px;
+        }
+
+        .reviews-container>div {
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        /* ======================
+     FOOTER
+  ====================== */
+        footer {
+            background-color: #053ca9;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            word-wrap: break-word;
+            margin: 10px 0;
+        }
+
+        .socialIcons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .socialIcons a {
+            text-decoration: none;
+            padding: 10px;
+            background-color: white;
+            border-radius: 50%;
+            transition: 0.3s;
+        }
+
+        .socialIcons a i {
+            font-size: 1.5em;
+            color: black;
+        }
+
+        .socialIcons a:hover {
+            background-color: #555;
+        }
+
+        /* ======================
+     RESPONSIVE DESIGN
+  ====================== */
+        @media screen and (max-width: 768px) {
+            header {
+                padding: 12px 15px;
+            }
+
+            .logo img {
+                max-height: 35px;
+            }
+
+            .website-name {
+                font-size: 14px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-icon {
+                display: block;
+            }
+
+            .dropdown-content.show {
+                display: block;
+            }
+
+            .hero {
+                height: 50vh;
+                min-height: 350px;
+                margin-top: 60px;
+            }
+
+            .hero h1 {
+                font-size: clamp(24px, 8vw, 36px);
+            }
+
+            .hero button {
+                padding: 10px 25px;
+                font-size: 16px;
+            }
+
+            .container {
+                padding: 30px 15px;
+            }
+
+            .section {
+                margin-bottom: 30px;
+            }
+
+            .section h2 {
+                font-size: 22px;
+            }
+
+            .section h3 {
+                font-size: 20px;
+            }
+
+            .content-wrapper {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .content,
+            .image-container {
+                flex: 1 1 100%;
+                width: 100%;
+            }
+
+            .image-container {
+                justify-content: center;
+            }
+
+            .image-container img {
+                max-width: 100%;
+                height: auto;
+                min-height: 200px;
+            }
+
+            .google-maps-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .google-maps {
+                width: 100%;
+                height: 250px;
+            }
+
+            .google-slides iframe,
+            .google-calendar iframe {
+                height: 300px;
+            }
+
+            .online-links {
+                padding: 0 15px;
+                text-align: left;
+            }
+
+            .online-links p {
+                margin-left: 0 !important;
+            }
+
+            .reviews-container {
+                padding: 0 5px;
+            }
+
+            .contact-info {
+                flex-direction: column;
+            }
+
+            .contact-item {
+                min-width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+
+            header {
+                padding: 10px 12px;
+            }
+
+            .logo img {
+                max-height: 30px;
+                margin-right: 8px;
+            }
+
+            .website-name {
+                font-size: 12px;
+            }
+
+            .hero {
+                height: 40vh;
+                min-height: 300px;
+                margin-top: 55px;
+            }
+
+            .hero h1 {
+                font-size: 24px;
+                margin-bottom: 15px;
+            }
+
+            .hero button {
+                padding: 8px 20px;
+                font-size: 14px;
+            }
+
+            .container {
+                padding: 20px 12px;
+            }
+
+            .section h2 {
+                font-size: 20px;
+            }
+
+            .section h3 {
+                font-size: 18px;
+            }
+
+            .content p,
+            .content-wrapper p {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .image-container img {
+                height: auto;
+                min-height: 180px;
+            }
+
+            .google-maps {
+                height: 220px;
+            }
+
+            .youtube-link iframe {
+                max-width: 100%;
+            }
+
+            .google-slides iframe,
+            .google-calendar iframe,
+            .google-docs iframe {
+                height: 250px;
+            }
+
+            .socialIcons {
+                gap: 10px;
+            }
+
+            .socialIcons a {
+                padding: 8px;
+            }
+
+            .socialIcons a i {
+                font-size: 1.3em;
+            }
+
+            footer p {
+                font-size: 12px;
+                padding: 0 10px;
+            }
+
+            .contact-form-container {
+                padding: 20px;
+            }
+        }
+
+        @media screen and (max-width: 360px) {
+            .website-name {
+                font-size: 11px;
+            }
+
+            .logo img {
+                max-height: 28px;
+            }
+
+            .hero h1 {
+                font-size: 20px;
+            }
+
+            .section h2 {
+                font-size: 18px;
+            }
+
+            .section h3 {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="logo-container">
+            <div class="logo">
+                <img src="https://drive.google.com/thumbnail?id=14JMiG1tI_QaU8sFrixI_q4P6tF7h005q&sz=w500"
+                    alt="Malling Repair Services - MOT & Tyres Centre Maidstone">
+            </div>
+            <div class="website-name">Malling Repair Services - MOT & Tyres Centre Maidstone</div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="dropdown-content">
+                <a href="index.html">Home</a>
+                <a href="About.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Contact Malling Repair Services</h1>
+        <a href="tel:01622663960"><button>Call Now</button></a>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2 style="text-align: center; color: #0066CC; font-size: 30px;">Get in Touch</h2>
+            <p style="text-align: center;">We're here to help with all your MOT testing, car servicing, tyre fitting, and vehicle repair needs in Maidstone. With over 40 years of experience, our team provides professional service you can trust. Contact us today for honest advice and quality workmanship.</p>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>34-38 Foster St<br>Maidstone ME15 6NH<br>United Kingdom</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Us</h3>
+                    <p>01622 663960</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p>enquiries@mallingrepairservice.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Friday: 8am - 5:30pm<br>Saturday: 8:30am - 4pm<br>Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-container">
+            <h2 style="text-align: center; color: #0066CC;">Send Us a Message</h2>
+            <form id="contactForm" action="mailto:enquiries@mallingrepairservice.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="vehicle">Vehicle Details</label>
+                    <input type="text" id="vehicle" name="vehicle" placeholder="Make, model, year">
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Required</label>
+                    <select id="service" name="service">
+                        <option value="">Select a service</option>
+                        <option value="mot">MOT Testing</option>
+                        <option value="servicing">Car Servicing</option>
+                        <option value="tyres">Tyre Fitting</option>
+                        <option value="repairs">Car Repairs</option>
+                        <option value="brakes">Brake Repairs</option>
+                        <option value="suspension">Suspension & Steering</option>
+                        <option value="diagnostics">Vehicle Diagnostics</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell us about your vehicle and requirements..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+
+        <div class="section">
+            <h2 style="text-align: center; color: #0066CC; font-size: 26px;">Find Us on Google</h2>
+            <div class="google-maps-container">
+                <div class="google-maps">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4381.46264816503!2d0.52421!3d51.269467!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47df322f0e756ac9%3A0xe242aefe78addbb4!2sMalling%20Repair%20Services%20-%20MOT%20%26%20Tyres%20Centre%20in%20Maidstone!5e1!3m2!1sen!2sus!4v1761638918129!5m2!1sen!2sus"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="google-maps">
+                    <iframe src="https://www.google.com/maps/d/embed?mid=1Q3how3b3kRuzI86zx9SGxID3LfAKhlA&ehbc=2E312F"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footerContainer">
+            <div class="socialIcons">
+                <a href="https://www.facebook.com/Mallingrepairservices"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/mallingrepairservice/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.google.com/viewer/place?mid=/g/1tph1095"><i class="fa-brands fa-google"></i></a>
+                <a href="https://uk.linkedin.com/company/malling-repair-services-limited"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <p>Copyright &copy;2025 | Malling Repair Services - MOT & Tyres Centre Maidstone | 34-38 Foster St, Maidstone ME15 6NH, United Kingdom | 01622 663960</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuIcon = document.querySelector('.mobile-menu-icon');
+            const dropdownContent = document.querySelector('.dropdown-content');
+
+            mobileMenuIcon.addEventListener('click', () => {
+                dropdownContent.classList.toggle('show');
+            });
+
+            // Close the dropdown when clicking outside
+            window.addEventListener('click', (e) => {
+                if (!e.target.matches('.mobile-menu-icon') && !e.target.matches('.fa-bars')) {
+                    dropdownContent.classList.remove('show');
+                }
+            });
+
+            // Contact form handling
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+
+                    // Get form data
+                    const formData = new FormData(this);
+                    const name = formData.get('name');
+                    const email = formData.get('email');
+                    const service = formData.get('service');
+
+                    // Simple validation
+                    if (!name || !email) {
+                        alert('Please fill in all required fields.');
+                        return;
+                    }
+
+                    // In a real application, you would send this data to a server
+                    // For now, we'll just show a success message
+                    alert(`Thank you ${name}! Your message has been received. We'll contact you soon about your ${service || 'enquiry'}.`);
+                    this.reset();
+                });
+            }
+        });
+
+        window.addEventListener('scroll', function () {
+            var header = document.getElementById('header');
+            header.classList.toggle('scrolled', window.pageYOffset > 0);
+        });
+    </script>
+
+</body>
+
+</html>
